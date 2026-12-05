@@ -1,0 +1,20 @@
+{
+  "name": "unicode_rbnf",
+  "package": "unicode-rbnf",
+  "version": "1.0.0",
+  "title": "مكتبة unicode_rbnf — مكتبة unicode_rbnf للغة APL للغة APL",
+  "description": "مكتبة unicode_rbnf للغة APL. كلمات عربية للغة APL تلف حزمة unicode_rbnf.",
+  "entry": "unicode_rbnf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unicode-rbnf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unicode_rbnf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unicode_rbnf"
+}
